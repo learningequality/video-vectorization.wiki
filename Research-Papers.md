@@ -2,9 +2,9 @@ Below is a list of research papers that this project has and/or can make use of.
 
 # Blackboard Style Videos
 
-* [NoteVideo: Facilitating Navigation of Blackboard-style Lecture Videos](https://drive.google.com/open?id=0Bzmbrj8wLiAaRlhFZTNjbjkxdk0) - Where it all started.
+* [NoteVideo: Facilitating Navigation of Blackboard-style Lecture Videos](https://drive.google.com/open?id=0Bzmbrj8wLiAaRlhFZTNjbjkxdk0) - Where it all started. 
 
-* [Visual Transcripts: Lecture Notes from Blackboard-Style Lecture Videos](https://drive.google.com/open?id=0Bzmbrj8wLiAacVpkVFZQVl8yWEk) - Improvement on NoteVideo. [Download demo under the "Source Materials" tab.](http://dl.acm.org/citation.cfm?id=2818123&CFID=649014973&CFTOKEN=67142087#)
+* [Visual Transcripts: Lecture Notes from Blackboard-Style Lecture Videos](https://drive.google.com/open?id=0Bzmbrj8wLiAacVpkVFZQVl8yWEk) - Improvement on NoteVideo. [View demo.](https://people.csail.mit.edu/hishin/projects/visual_transcripts/khan1/visual_transcript_v2.html)
 
 * [Media Content Analysis for Creation and Annotation of Video Learning Objects](https://drive.google.com/open?id=0Bzmbrj8wLiAaQ1FzWlUtWDF5YnM) - Page 59 is a good place to start.
 
