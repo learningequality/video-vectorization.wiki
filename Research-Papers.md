@@ -24,6 +24,13 @@ Below is a list of research papers that this project has and/or can make use of.
 
 * [Particle Video: Long-Range Motion Estimation using Point Trajectories.pdf](https://drive.google.com/open?id=0Bzmbrj8wLiAaQlBxbnFMWXJwbnc) - Alternative to feature tracking and optical flow.
 
+# Authoring
+
+* [Non-Sequential Authoring of Handwritten Video Lectures with Pentimento](https://drive.google.com/open?id=0Bzmbrj8wLiAadkdiSU1NVHBmV1k) - Just what we need. 
+
+* [Creating and Editing "Digital Blackboard" Videos using Pentimento: With a Focus on
+Syncing Audio and Visual Components](https://drive.google.com/open?id=0Bzmbrj8wLiAaU0VMTTJDZVhqMjQ) - Pentimento but implmented using a web interface. [View the projcet on GitHub](https://github.com/aehsu/pentimento).
+
 # Other
 
 * [Content-based Search of Video Using Color, Texture, and Motion](https://drive.google.com/open?id=0Bzmbrj8wLiAaZlI1T1R5TmRvSms) - Might come in handy.
