@@ -29,7 +29,10 @@ Below is a list of research papers that this project has and/or can make use of.
 * [Non-Sequential Authoring of Handwritten Video Lectures with Pentimento](https://drive.google.com/open?id=0Bzmbrj8wLiAadkdiSU1NVHBmV1k) - Just what we need. 
 
 * [Creating and Editing "Digital Blackboard" Videos using Pentimento: With a Focus on
-Syncing Audio and Visual Components](https://drive.google.com/open?id=0Bzmbrj8wLiAaU0VMTTJDZVhqMjQ) - Pentimento but implmented using a web interface. [View the projcet on GitHub](https://github.com/aehsu/pentimento). [View a demo.](https://rawgit.com/aehsu/pentimento/master/src/index.html)
+Syncing Audio and Visual Components](https://drive.google.com/open?id=0Bzmbrj8wLiAaU0VMTTJDZVhqMjQ) - Pentimento but implmented using a web interface. 
+  * [View the projcet on GitHub](https://github.com/aehsu/pentimento). 
+  * [View a demo of authoring side.](https://rawgit.com/aehsu/pentimento/master/src/index.html)
+  * [View a demo of rendering side.](http://web.mit.edu/lu16j/www/pentimento/index.html)
 
 # Other
 
