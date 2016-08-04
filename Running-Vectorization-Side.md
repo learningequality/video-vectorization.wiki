@@ -13,7 +13,7 @@
     * [Download the latest OpenCV 2.*](https://sourceforge.net/projects/opencvlibrary/files/opencv-unix/)
     * Unzip the zip and cd into the directory. Then create a directory `release` and cd into it.
     * Make sure you are working on your virtual env before running the following command. 
-        * `cmake -D MAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=$VIRTUAL_ENV/local/ -D PYTHON_EXECUTABLE=$VIRTUAL_ENV/bin/python -D PYTHON_PACKAGES_PATH=$VIRTUAL_ENV/lib/python2.7/site-packages ..\`
+        * `cmake -D MAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=$VIRTUAL_ENV/local/ -D PYTHON_EXECUTABLE=$VIRTUAL_ENV/bin/python -D PYTHON_PACKAGES_PATH=$VIRTUAL_ENV/lib/python2.7/site-packages ..`
     * Run `make -j8`
     * Run `make install`
     * Test that OpenCV is working by entering the python shell and importing OpenCV
