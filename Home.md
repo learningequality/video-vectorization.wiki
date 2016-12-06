@@ -1,8 +1,8 @@
 ## Overview
 This project consists of 3 parts.
 
-1. **Vectorization** - Vectorize currently existing blackboard style educational videos. This consists of identifying user actions, such as drawing and erasing, and extracting these actions into a time-stamped vector-based representation.
-2. **Rendering** - Vector Video Player that renders the vector video format within a browser.
+1. **Vectorization** - Vectorize currently existing blackboard style educational videos. This consists of identifying user actions, such as drawing and erasing, and extracting these actions into a time-stamped vector-based representation in a JSON format.
+2. **Rendering** - Vector Video Player that takes a JSON file as input, and renders the vector video format within a browser using JavaScript and the HTML5 Canvas.
 3. **Authoring** - Allow authoring, editing, and localizing vector videos within a browser.
 
 ![video_vectorization_slide](https://github.com/learningequality/video-vectorization/raw/master/video_vectorization_slide.png)
