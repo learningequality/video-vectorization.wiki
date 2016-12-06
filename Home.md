@@ -6,16 +6,13 @@ This project consists of 3 parts.
 3. **Authoring** - Allow authoring, editing, and localizing vector videos within a browser.
 
 ![video_vectorization_slide](https://github.com/learningequality/video-vectorization/raw/master/video_vectorization_slide.png)
+
 ## Motivation
 
 * Huge space/bandwidths savings, 250x or better.
-* Support small screens using adaptive zoom.
-* Can be authored, edited, and localized using low-powered devices, with no loss of quality and no need for encoding video.
-
-## Parts
-
-
-
+* Support smaller screens using adaptive zoom.
+* Allow authoring and editing of education content without the need of screen capture and video encoding.
+* Allow content to be created/edited/localized even on low-powered devices.
 
 ## Status 
 1. **Vectorization** - Currently can process basic Khan Academy Videos, but are working to handle more complicated features including panning, zooming, etc. We are also planning on being able to process blackboard videos where a professor is in front of a chalk/white board.
