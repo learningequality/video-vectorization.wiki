@@ -15,6 +15,8 @@ This project consists of 3 parts.
 * Allow content to be created/edited/localized even on low-powered devices.
 
 ## Status 
-1. **Vectorization** - Currently can process basic Khan Academy Videos, but are working to handle more complicated features including panning, zooming, etc. We are also planning on being able to process blackboard videos where a professor is in front of a chalk/white board.
-2. **Rendering** - A basic alpha version of the Vector Video Player has been developed and can be viewed under [/vectorvideoplayer](https://github.com/learningequality/video-vectorization/tree/master/vectorvideoplayer).
-3. **Authoring** - Future goal.
+1. **Vectorization** - Currently, we can process basic Khan Academy Videos. However, we are planning to handle more complicated features including panning, zooming, etc, and even videos that involve an instructor in front of a chalk/white board.
+
+2. **Rendering** - A basic alpha version of the Vector Video Player has been developed and can be viewed in the [repo](https://github.com/learningequality/video-vectorization/tree/master/vectorvideoplayer).
+
+3. **Authoring** - Coming soon.
