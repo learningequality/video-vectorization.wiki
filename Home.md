@@ -1,3 +1,5 @@
+# Overview
+![video_vectorization_slide](https://github.com/learningequality/video-vectorization/raw/master/video_vectorization_slide.png)
 # Motivation
 
 * Huge space/bandwidths savings, 250x or better.
