@@ -11,7 +11,7 @@ This project consists of 3 parts.
 
 * Huge space/bandwidths savings, 250x or better.
 * Support smaller screens using adaptive zoom.
-* Allow authoring and editing of education content without the need of screen capture and video encoding.
+* Allow authoring and editing of educational content without the need of screen capture and video encoding.
 * Allow content to be created/edited/localized even on low-powered devices.
 
 ## Status 
